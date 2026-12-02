@@ -49,17 +49,16 @@
     "slug": "replication-lag",
     "status": "degraded",
     "uptime": "99.19%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "95.83%",
-    "uptimeYear": "96.41%",
+    "uptimeDay": "92.57%",
+    "uptimeWeek": "98.94%",
+    "uptimeMonth": "95.59%",
+    "uptimeYear": "96.40%",
     "time": 296,
     "timeDay": 384,
     "timeWeek": 490,
     "timeMonth": 463,
     "timeYear": 331,
     "dailyMinutesDown": {
-      "2026-05-15": 56,
       "2026-05-18": 97,
       "2026-05-19": 179,
       "2026-05-20": 172,
@@ -148,7 +147,8 @@
       "2026-11-16": 61,
       "2026-11-15": 441,
       "2026-11-19": 233,
-      "2026-11-18": 68
+      "2026-11-18": 68,
+      "2026-12-02": 107
     }
   },
   {
