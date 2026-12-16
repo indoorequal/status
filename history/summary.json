@@ -49,10 +49,10 @@
     "slug": "replication-lag",
     "status": "down",
     "uptime": "99.14%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "95.31%",
-    "uptimeYear": "96.14%",
+    "uptimeDay": "96.64%",
+    "uptimeWeek": "99.52%",
+    "uptimeMonth": "95.20%",
+    "uptimeYear": "96.13%",
     "time": 322,
     "timeDay": 462,
     "timeWeek": 510,
@@ -149,7 +149,7 @@
       "2026-12-03": 898,
       "2026-12-02": 363,
       "2026-12-04": 495,
-      "2026-12-16": 0
+      "2026-12-16": 48
     }
   },
   {
