@@ -34,7 +34,7 @@
     "time": 736,
     "timeDay": 887,
     "timeWeek": 677,
-    "timeMonth": 680,
+    "timeMonth": 678,
     "timeYear": 727,
     "dailyMinutesDown": {
       "2026-03-25": 53,
@@ -47,19 +47,18 @@
     "url": "https://tiles.indoorequal.org/replicationstatus",
     "icon": "https://icons.duckduckgo.com/ip3/tiles.indoorequal.org.ico",
     "slug": "replication-lag",
-    "status": "up",
-    "uptime": "99.12%",
-    "uptimeDay": "100.00%",
+    "status": "degraded",
+    "uptime": "99.13%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "95.78%",
     "uptimeMonth": "94.06%",
-    "uptimeYear": "96.04%",
+    "uptimeYear": "96.08%",
     "time": 326,
-    "timeDay": 517,
-    "timeWeek": 462,
-    "timeMonth": 485,
+    "timeDay": 446,
+    "timeWeek": 455,
+    "timeMonth": 481,
     "timeYear": 371,
     "dailyMinutesDown": {
-      "2026-05-25": 186,
       "2026-05-26": 215,
       "2026-05-28": 525,
       "2026-05-29": 205,
@@ -148,7 +147,8 @@
       "2026-12-02": 363,
       "2026-12-04": 495,
       "2026-12-16": 422,
-      "2026-12-19": 425
+      "2026-12-19": 425,
+      "2026-12-25": 0
     }
   },
   {
@@ -165,7 +165,7 @@
     "time": 813,
     "timeDay": 816,
     "timeWeek": 791,
-    "timeMonth": 819,
+    "timeMonth": 823,
     "timeYear": 798,
     "dailyMinutesDown": {
       "2026-04-03": 345,
