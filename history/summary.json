@@ -47,15 +47,15 @@
     "url": "https://tiles.indoorequal.org/replicationstatus",
     "icon": "https://icons.duckduckgo.com/ip3/tiles.indoorequal.org.ico",
     "slug": "replication-lag",
-    "status": "degraded",
-    "uptime": "99.13%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "95.78%",
-    "uptimeMonth": "94.06%",
-    "uptimeYear": "96.08%",
-    "time": 326,
-    "timeDay": 446,
-    "timeWeek": 455,
+    "status": "up",
+    "uptime": "99.11%",
+    "uptimeDay": "73.64%",
+    "uptimeWeek": "92.02%",
+    "uptimeMonth": "93.19%",
+    "uptimeYear": "96.01%",
+    "time": 327,
+    "timeDay": 457,
+    "timeWeek": 457,
     "timeMonth": 481,
     "timeYear": 371,
     "dailyMinutesDown": {
@@ -148,7 +148,7 @@
       "2026-12-04": 495,
       "2026-12-16": 422,
       "2026-12-19": 425,
-      "2026-12-25": 0
+      "2026-12-25": 380
     }
   },
   {
