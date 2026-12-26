@@ -1,7 +1,7 @@
 url: https://tiles.indoorequal.org/replicationstatus
-status: degraded
+status: down
 code: 200
-responseTime: 665
-lastUpdated: 2026-12-26T09:43:08.397Z
+responseTime: 570
+lastUpdated: 2026-12-26T19:46:27.233Z
 startTime: 2022-06-23T17:20:01.000Z
 generator: Upptime <https://github.com/upptime/upptime>
