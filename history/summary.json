@@ -14,7 +14,7 @@
     "timeDay": 684,
     "timeWeek": 607,
     "timeMonth": 566,
-    "timeYear": 595,
+    "timeYear": 594,
     "dailyMinutesDown": {
       "2026-04-03": 345,
       "2026-04-02": 56
@@ -47,17 +47,17 @@
     "url": "https://tiles.indoorequal.org/replicationstatus",
     "icon": "https://icons.duckduckgo.com/ip3/tiles.indoorequal.org.ico",
     "slug": "replication-lag",
-    "status": "down",
-    "uptime": "99.07%",
-    "uptimeDay": "41.54%",
-    "uptimeWeek": "77.94%",
-    "uptimeMonth": "88.98%",
-    "uptimeYear": "95.80%",
+    "status": "degraded",
+    "uptime": "99.02%",
+    "uptimeDay": "0.00%",
+    "uptimeWeek": "66.87%",
+    "uptimeMonth": "86.44%",
+    "uptimeYear": "95.59%",
     "time": 330,
-    "timeDay": 416,
-    "timeWeek": 475,
-    "timeMonth": 473,
-    "timeYear": 374,
+    "timeDay": 457,
+    "timeWeek": 484,
+    "timeMonth": 476,
+    "timeYear": 375,
     "dailyMinutesDown": {
       "2026-05-29": 205,
       "2026-05-31": 63,
@@ -149,7 +149,8 @@
       "2026-12-25": 380,
       "2026-12-27": 625,
       "2026-12-26": 857,
-      "2026-12-28": 362
+      "2026-12-29": 38,
+      "2026-12-28": 1440
     }
   },
   {
@@ -158,7 +159,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/taginfo.indoorequal.org.ico",
     "slug": "taginfo-indoorequal-org",
     "status": "up",
-    "uptime": "97.70%",
+    "uptime": "97.71%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
@@ -167,7 +168,7 @@
     "timeDay": 662,
     "timeWeek": 773,
     "timeMonth": 804,
-    "timeYear": 797,
+    "timeYear": 796,
     "dailyMinutesDown": {
       "2026-04-03": 345,
       "2026-04-02": 55
